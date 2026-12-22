@@ -1,0 +1,1463 @@
+{
+  "type": "fieldnote_result",
+  "date": "20261222",
+  "place": "名古屋",
+  "place_code": "48",
+  "baba_code": 24,
+  "title": "2026.12.22 名古屋競馬 結果",
+  "races": [
+    {
+      "race_no": 1,
+      "race_name": "Ｃ２２組",
+      "konsen": {
+        "name": "混戦度",
+        "value": 20.9,
+        "is_focus": false,
+        "gap12": 2.83,
+        "gap15": 12.95,
+        "gap12_mid": 0.8,
+        "gap15_mid": 3.0,
+        "focus_th": 30.0,
+        "sc12": 0.2204,
+        "sc15": 0.1881
+      },
+      "pred_top5": [
+        {
+          "mark": "◎",
+          "umaban": 1,
+          "name": "アロハオエ",
+          "score": 63.07,
+          "sp": 65.5,
+          "base_index": 84.0,
+          "jockey": "丸野勝",
+          "jockey_add": 5.39875,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612220124&date=2026%2F12%2F22&no=1&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=1&condition=1",
+            "nar_condition": "1"
+          }
+        },
+        {
+          "mark": "〇",
+          "umaban": 2,
+          "name": "ブルーリュバン",
+          "score": 60.24,
+          "sp": 65.8,
+          "base_index": 77.0,
+          "jockey": "大畑雅",
+          "jockey_add": 4.27375,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612220124&date=2026%2F12%2F22&no=1&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=1&condition=1",
+            "nar_condition": "1"
+          }
+        },
+        {
+          "mark": "▲",
+          "umaban": 8,
+          "name": "ピクシーゲイル",
+          "score": 57.01,
+          "sp": 63.3,
+          "base_index": 83.0,
+          "jockey": "木之葵",
+          "jockey_add": 0.0,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612220124&date=2026%2F12%2F22&no=1&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=1&condition=1",
+            "nar_condition": "1"
+          }
+        },
+        {
+          "mark": "△",
+          "umaban": 4,
+          "name": "クラリノ",
+          "score": 56.78,
+          "sp": 61.3,
+          "base_index": 82.0,
+          "jockey": "加藤聡",
+          "jockey_add": 5.827500000000001,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612220124&date=2026%2F12%2F22&no=1&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=1&condition=1",
+            "nar_condition": "1"
+          }
+        },
+        {
+          "mark": "☆",
+          "umaban": 9,
+          "name": "ファフロツキーズ",
+          "score": 50.12,
+          "sp": 59.1,
+          "base_index": 80.0,
+          "jockey": "小笠羚",
+          "jockey_add": 0.0,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612220124&date=2026%2F12%2F22&no=1&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=1&condition=1",
+            "nar_condition": "1"
+          }
+        }
+      ],
+      "result_top3": [
+        {
+          "rank": 1,
+          "umaban": 3,
+          "name": "ピコブロッサム"
+        },
+        {
+          "rank": 2,
+          "umaban": 8,
+          "name": "ピクシーゲイル"
+        },
+        {
+          "rank": 3,
+          "umaban": 7,
+          "name": "サノノスレーヴ"
+        }
+      ],
+      "pred_hit": false,
+      "sanrenpuku": {
+        "combo": "3-7-8",
+        "payout": 780
+      },
+      "bet_box": {
+        "is_focus": false
+      },
+      "source": {
+        "predict_json": "output/predict_20261222_24.json",
+        "racemark_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_babaCode=24&k_raceDate=2026/12/22&k_raceNo=1",
+        "refundmoney_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RefundMoneyList?k_babaCode=24&k_raceDate=2026/12/22"
+      }
+    },
+    {
+      "race_no": 2,
+      "race_name": "Ｃ２１組",
+      "konsen": {
+        "name": "混戦度",
+        "value": 27.5,
+        "is_focus": false,
+        "gap12": 2.38,
+        "gap15": 6.41,
+        "gap12_mid": 0.8,
+        "gap15_mid": 3.0,
+        "focus_th": 30.0,
+        "sc12": 0.2516,
+        "sc15": 0.3188
+      },
+      "pred_top5": [
+        {
+          "mark": "◎",
+          "umaban": 3,
+          "name": "サマーバンク",
+          "score": 60.55,
+          "sp": 65.8,
+          "base_index": 86.0,
+          "jockey": "丸山真",
+          "jockey_add": 2.72375,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612220224&date=2026%2F12%2F22&no=2&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=2&condition=1",
+            "nar_condition": "1"
+          }
+        },
+        {
+          "mark": "〇",
+          "umaban": 5,
+          "name": "フェンリル",
+          "score": 58.17,
+          "sp": 64.2,
+          "base_index": 75.5,
+          "jockey": "今井貴",
+          "jockey_add": 5.51125,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612220224&date=2026%2F12%2F22&no=2&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=2&condition=1",
+            "nar_condition": "1"
+          }
+        },
+        {
+          "mark": "▲",
+          "umaban": 1,
+          "name": "デュアルブレイド",
+          "score": 56.51,
+          "sp": 62.0,
+          "base_index": 81.0,
+          "jockey": "細川智",
+          "jockey_add": 3.3762499999999998,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612220224&date=2026%2F12%2F22&no=2&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=2&condition=1",
+            "nar_condition": "1"
+          }
+        },
+        {
+          "mark": "△",
+          "umaban": 4,
+          "name": "サトノアンナ",
+          "score": 55.6,
+          "sp": 62.3,
+          "base_index": 76.0,
+          "jockey": "村上弘",
+          "jockey_add": 3.6725000000000003,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612220224&date=2026%2F12%2F22&no=2&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=2&condition=1",
+            "nar_condition": "1"
+          }
+        },
+        {
+          "mark": "☆",
+          "umaban": 11,
+          "name": "アマビエ",
+          "score": 54.14,
+          "sp": 61.0,
+          "base_index": 79.0,
+          "jockey": "阪野学",
+          "jockey_add": 1.7625,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612220224&date=2026%2F12%2F22&no=2&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=2&condition=1",
+            "nar_condition": "1"
+          }
+        }
+      ],
+      "result_top3": [
+        {
+          "rank": 1,
+          "umaban": 5,
+          "name": "フェンリル"
+        },
+        {
+          "rank": 2,
+          "umaban": 3,
+          "name": "サマーバンク"
+        },
+        {
+          "rank": 3,
+          "umaban": 10,
+          "name": "エコロガルダ"
+        }
+      ],
+      "pred_hit": false,
+      "sanrenpuku": {
+        "combo": "3-5-10",
+        "payout": 200
+      },
+      "bet_box": {
+        "is_focus": false
+      },
+      "source": {
+        "predict_json": "output/predict_20261222_24.json",
+        "racemark_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_babaCode=24&k_raceDate=2026/12/22&k_raceNo=2",
+        "refundmoney_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RefundMoneyList?k_babaCode=24&k_raceDate=2026/12/22"
+      }
+    },
+    {
+      "race_no": 4,
+      "race_name": "Ｃ２０組",
+      "konsen": {
+        "name": "混戦度",
+        "value": 27.1,
+        "is_focus": false,
+        "gap12": 2.04,
+        "gap15": 8.88,
+        "gap12_mid": 0.8,
+        "gap15_mid": 3.0,
+        "focus_th": 30.0,
+        "sc12": 0.2817,
+        "sc15": 0.2525
+      },
+      "pred_top5": [
+        {
+          "mark": "◎",
+          "umaban": 2,
+          "name": "マックスハート",
+          "score": 62.43,
+          "sp": 69.6,
+          "base_index": 99.0,
+          "jockey": "加藤誓",
+          "jockey_add": 1.6425,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612220424&date=2026%2F12%2F22&no=4&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=4&condition=1",
+            "nar_condition": "1"
+          }
+        },
+        {
+          "mark": "〇",
+          "umaban": 7,
+          "name": "ポンテヴェッキオ",
+          "score": 60.39,
+          "sp": 70.3,
+          "base_index": 82.0,
+          "jockey": "加藤聡",
+          "jockey_add": 5.827500000000001,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612220424&date=2026%2F12%2F22&no=4&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=4&condition=1",
+            "nar_condition": "1"
+          }
+        },
+        {
+          "mark": "▲",
+          "umaban": 5,
+          "name": "デルマテイネ",
+          "score": 56.03,
+          "sp": 68.1,
+          "base_index": 84.0,
+          "jockey": "柿原翔",
+          "jockey_add": 1.98,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612220424&date=2026%2F12%2F22&no=4&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=4&condition=1",
+            "nar_condition": "1"
+          }
+        },
+        {
+          "mark": "△",
+          "umaban": 1,
+          "name": "プロットシッケンズ",
+          "score": 55.37,
+          "sp": 65.5,
+          "base_index": 88.0,
+          "jockey": "大畑慧",
+          "jockey_add": 3.7337499999999997,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612220424&date=2026%2F12%2F22&no=4&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=4&condition=1",
+            "nar_condition": "1"
+          }
+        },
+        {
+          "mark": "☆",
+          "umaban": 9,
+          "name": "ウォーターハクビ",
+          "score": 53.55,
+          "sp": 65.2,
+          "base_index": 84.0,
+          "jockey": "近藤颯",
+          "jockey_add": 3.4675000000000002,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612220424&date=2026%2F12%2F22&no=4&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=4&condition=1",
+            "nar_condition": "1"
+          }
+        }
+      ],
+      "result_top3": [
+        {
+          "rank": 1,
+          "umaban": 2,
+          "name": "マックスハート"
+        },
+        {
+          "rank": 2,
+          "umaban": 7,
+          "name": "ポンテヴェッキオ"
+        },
+        {
+          "rank": 3,
+          "umaban": 1,
+          "name": "プロットシッケンズ"
+        }
+      ],
+      "pred_hit": true,
+      "sanrenpuku": {
+        "combo": "1-2-7",
+        "payout": 1450
+      },
+      "bet_box": {
+        "is_focus": false
+      },
+      "source": {
+        "predict_json": "output/predict_20261222_24.json",
+        "racemark_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_babaCode=24&k_raceDate=2026/12/22&k_raceNo=4",
+        "refundmoney_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RefundMoneyList?k_babaCode=24&k_raceDate=2026/12/22"
+      }
+    },
+    {
+      "race_no": 5,
+      "race_name": "Ｃ１９組",
+      "konsen": {
+        "name": "混戦度",
+        "value": 26.5,
+        "is_focus": false,
+        "gap12": 2.34,
+        "gap15": 7.56,
+        "gap12_mid": 0.8,
+        "gap15_mid": 3.0,
+        "focus_th": 30.0,
+        "sc12": 0.2548,
+        "sc15": 0.2841
+      },
+      "pred_top5": [
+        {
+          "mark": "◎",
+          "umaban": 6,
+          "name": "シュトルムカイザー",
+          "score": 61.16,
+          "sp": 70.9,
+          "base_index": 90.0,
+          "jockey": "小笠羚",
+          "jockey_add": 0.0,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612220524&date=2026%2F12%2F22&no=5&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=5&condition=1",
+            "nar_condition": "1"
+          }
+        },
+        {
+          "mark": "〇",
+          "umaban": 4,
+          "name": "ウメミライ",
+          "score": 58.82,
+          "sp": 68.1,
+          "base_index": 82.0,
+          "jockey": "塚本征",
+          "jockey_add": 5.9275,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612220524&date=2026%2F12%2F22&no=5&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=5&condition=1",
+            "nar_condition": "1"
+          }
+        },
+        {
+          "mark": "▲",
+          "umaban": 1,
+          "name": "ショウナンライラ",
+          "score": 55.82,
+          "sp": 65.8,
+          "base_index": 88.0,
+          "jockey": "木之葵",
+          "jockey_add": 0.0,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612220524&date=2026%2F12%2F22&no=5&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=5&condition=1",
+            "nar_condition": "1"
+          }
+        },
+        {
+          "mark": "△",
+          "umaban": 3,
+          "name": "ハウスオンファイア",
+          "score": 54.02,
+          "sp": 62.9,
+          "base_index": 85.0,
+          "jockey": "大畑慧",
+          "jockey_add": 3.7337499999999997,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612220524&date=2026%2F12%2F22&no=5&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=5&condition=1",
+            "nar_condition": "1"
+          }
+        },
+        {
+          "mark": "☆",
+          "umaban": 9,
+          "name": "ハスカップジャム",
+          "score": 53.6,
+          "sp": 64.5,
+          "base_index": 85.0,
+          "jockey": "渡邊竜",
+          "jockey_add": 0.0,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612220524&date=2026%2F12%2F22&no=5&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=5&condition=1",
+            "nar_condition": "1"
+          }
+        }
+      ],
+      "result_top3": [
+        {
+          "rank": 1,
+          "umaban": 6,
+          "name": "シュトルムカイザー"
+        },
+        {
+          "rank": 2,
+          "umaban": 3,
+          "name": "ハウスオンファイア"
+        },
+        {
+          "rank": 3,
+          "umaban": 4,
+          "name": "ウメミライ"
+        }
+      ],
+      "pred_hit": true,
+      "sanrenpuku": {
+        "combo": "3-4-6",
+        "payout": 2000
+      },
+      "bet_box": {
+        "is_focus": false
+      },
+      "source": {
+        "predict_json": "output/predict_20261222_24.json",
+        "racemark_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_babaCode=24&k_raceDate=2026/12/22&k_raceNo=5",
+        "refundmoney_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RefundMoneyList?k_babaCode=24&k_raceDate=2026/12/22"
+      }
+    },
+    {
+      "race_no": 6,
+      "race_name": "村松龍介誕生記念賞 村松龍介誕生記念Ｂ４",
+      "konsen": {
+        "name": "混戦度",
+        "value": 6.2,
+        "is_focus": false,
+        "gap12": 20.82,
+        "gap15": 24.72,
+        "gap12_mid": 0.8,
+        "gap15_mid": 3.0,
+        "focus_th": 30.0,
+        "sc12": 0.037,
+        "sc15": 0.1082
+      },
+      "pred_top5": [
+        {
+          "mark": "◎",
+          "umaban": 5,
+          "name": "アレステソーロ",
+          "score": 73.68,
+          "sp": 83.4,
+          "base_index": 112.0,
+          "jockey": "今井貴",
+          "jockey_add": 5.51125,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612220624&date=2026%2F12%2F22&no=6&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=6&condition=1",
+            "nar_condition": "1"
+          }
+        },
+        {
+          "mark": "〇",
+          "umaban": 10,
+          "name": "ラントリサント",
+          "score": 52.86,
+          "sp": 69.6,
+          "base_index": 101.0,
+          "jockey": "細川智",
+          "jockey_add": 3.3762499999999998,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612220624&date=2026%2F12%2F22&no=6&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=6&condition=1",
+            "nar_condition": "1"
+          }
+        },
+        {
+          "mark": "▲",
+          "umaban": 9,
+          "name": "エイシンナザレ",
+          "score": 51.46,
+          "sp": 67.7,
+          "base_index": 101.0,
+          "jockey": "大畑慧",
+          "jockey_add": 3.7337499999999997,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612220624&date=2026%2F12%2F22&no=6&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=6&condition=1",
+            "nar_condition": "1"
+          }
+        },
+        {
+          "mark": "△",
+          "umaban": 1,
+          "name": "カフジアッサム",
+          "score": 50.6,
+          "sp": 67.7,
+          "base_index": 100.0,
+          "jockey": "近藤颯",
+          "jockey_add": 3.4675000000000002,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612220624&date=2026%2F12%2F22&no=6&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=6&condition=1",
+            "nar_condition": "1"
+          }
+        },
+        {
+          "mark": "☆",
+          "umaban": 2,
+          "name": "カフジジャワ",
+          "score": 48.96,
+          "sp": 68.4,
+          "base_index": 96.0,
+          "jockey": "大畑雅",
+          "jockey_add": 4.27375,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612220624&date=2026%2F12%2F22&no=6&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=6&condition=1",
+            "nar_condition": "1"
+          }
+        }
+      ],
+      "result_top3": [
+        {
+          "rank": 1,
+          "umaban": 5,
+          "name": "アレステソーロ"
+        },
+        {
+          "rank": 2,
+          "umaban": 8,
+          "name": "タガノアイゼン"
+        },
+        {
+          "rank": 3,
+          "umaban": 1,
+          "name": "カフジアッサム"
+        }
+      ],
+      "pred_hit": false,
+      "sanrenpuku": {
+        "combo": "1-5-8",
+        "payout": 530
+      },
+      "bet_box": {
+        "is_focus": false
+      },
+      "source": {
+        "predict_json": "output/predict_20261222_24.json",
+        "racemark_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_babaCode=24&k_raceDate=2026/12/22&k_raceNo=6",
+        "refundmoney_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RefundMoneyList?k_babaCode=24&k_raceDate=2026/12/22"
+      }
+    },
+    {
+      "race_no": 7,
+      "race_name": "アルヘナ賞Ｂ５",
+      "konsen": {
+        "name": "混戦度",
+        "value": 27.5,
+        "is_focus": false,
+        "gap12": 2.27,
+        "gap15": 6.9,
+        "gap12_mid": 0.8,
+        "gap15_mid": 3.0,
+        "focus_th": 30.0,
+        "sc12": 0.2606,
+        "sc15": 0.303
+      },
+      "pred_top5": [
+        {
+          "mark": "◎",
+          "umaban": 6,
+          "name": "スカイレックス",
+          "score": 60.14,
+          "sp": 80.5,
+          "base_index": 107.0,
+          "jockey": "村上弘",
+          "jockey_add": 3.6725000000000003,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612220724&date=2026%2F12%2F22&no=7&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=7&condition=1",
+            "nar_condition": "1"
+          }
+        },
+        {
+          "mark": "〇",
+          "umaban": 2,
+          "name": "ガーニュ",
+          "score": 57.87,
+          "sp": 77.3,
+          "base_index": 103.0,
+          "jockey": "加藤聡",
+          "jockey_add": 5.827500000000001,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612220724&date=2026%2F12%2F22&no=7&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=7&condition=1",
+            "nar_condition": "1"
+          }
+        },
+        {
+          "mark": "▲",
+          "umaban": 1,
+          "name": "バイバイダーリン",
+          "score": 55.23,
+          "sp": 75.7,
+          "base_index": 98.0,
+          "jockey": "丸野勝",
+          "jockey_add": 5.39875,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612220724&date=2026%2F12%2F22&no=7&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=7&condition=1",
+            "nar_condition": "1"
+          }
+        },
+        {
+          "mark": "△",
+          "umaban": 4,
+          "name": "リョウライライ",
+          "score": 54.21,
+          "sp": 76.4,
+          "base_index": 99.0,
+          "jockey": "柿原翔",
+          "jockey_add": 1.98,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612220724&date=2026%2F12%2F22&no=7&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=7&condition=1",
+            "nar_condition": "1"
+          }
+        },
+        {
+          "mark": "☆",
+          "umaban": 5,
+          "name": "ハクサンミニョン",
+          "score": 53.24,
+          "sp": 73.8,
+          "base_index": 100.0,
+          "jockey": "近藤颯",
+          "jockey_add": 3.4675000000000002,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612220724&date=2026%2F12%2F22&no=7&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=7&condition=1",
+            "nar_condition": "1"
+          }
+        }
+      ],
+      "result_top3": [
+        {
+          "rank": 1,
+          "umaban": 10,
+          "name": "ナックスプレンダー"
+        },
+        {
+          "rank": 2,
+          "umaban": 2,
+          "name": "ガーニュ"
+        },
+        {
+          "rank": 3,
+          "umaban": 6,
+          "name": "スカイレックス"
+        }
+      ],
+      "pred_hit": false,
+      "sanrenpuku": {
+        "combo": "2-6-10",
+        "payout": 250
+      },
+      "bet_box": {
+        "is_focus": false
+      },
+      "source": {
+        "predict_json": "output/predict_20261222_24.json",
+        "racemark_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_babaCode=24&k_raceDate=2026/12/22&k_raceNo=7",
+        "refundmoney_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RefundMoneyList?k_babaCode=24&k_raceDate=2026/12/22"
+      }
+    },
+    {
+      "race_no": 8,
+      "race_name": "カストル賞Ｂ３",
+      "konsen": {
+        "name": "混戦度",
+        "value": 13.8,
+        "is_focus": false,
+        "gap12": 5.96,
+        "gap15": 14.26,
+        "gap12_mid": 0.8,
+        "gap15_mid": 3.0,
+        "focus_th": 30.0,
+        "sc12": 0.1183,
+        "sc15": 0.1738
+      },
+      "pred_top5": [
+        {
+          "mark": "◎",
+          "umaban": 6,
+          "name": "トリスティ",
+          "score": 65.57,
+          "sp": 77.0,
+          "base_index": 128.0,
+          "jockey": "小笠羚",
+          "jockey_add": 0.0,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612220824&date=2026%2F12%2F22&no=8&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=8&condition=1",
+            "nar_condition": "1"
+          }
+        },
+        {
+          "mark": "〇",
+          "umaban": 5,
+          "name": "アカツキロットリー",
+          "score": 59.61,
+          "sp": 75.1,
+          "base_index": 104.0,
+          "jockey": "丸野勝",
+          "jockey_add": 5.39875,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612220824&date=2026%2F12%2F22&no=8&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=8&condition=1",
+            "nar_condition": "1"
+          }
+        },
+        {
+          "mark": "▲",
+          "umaban": 7,
+          "name": "アスキステソーロ",
+          "score": 55.86,
+          "sp": 72.5,
+          "base_index": 104.0,
+          "jockey": "今井貴",
+          "jockey_add": 5.51125,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612220824&date=2026%2F12%2F22&no=8&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=8&condition=1",
+            "nar_condition": "1"
+          }
+        },
+        {
+          "mark": "△",
+          "umaban": 1,
+          "name": "アフロビート",
+          "score": 53.1,
+          "sp": 72.5,
+          "base_index": 98.0,
+          "jockey": "細川智",
+          "jockey_add": 3.3762499999999998,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612220824&date=2026%2F12%2F22&no=8&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=8&condition=1",
+            "nar_condition": "1"
+          }
+        },
+        {
+          "mark": "☆",
+          "umaban": 3,
+          "name": "アルデスト",
+          "score": 51.31,
+          "sp": 71.2,
+          "base_index": 102.0,
+          "jockey": "阪野学",
+          "jockey_add": 1.7625,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612220824&date=2026%2F12%2F22&no=8&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=8&condition=1",
+            "nar_condition": "1"
+          }
+        }
+      ],
+      "result_top3": [
+        {
+          "rank": 1,
+          "umaban": 2,
+          "name": "ヴァルドグラース"
+        },
+        {
+          "rank": 2,
+          "umaban": 6,
+          "name": "トリスティ"
+        },
+        {
+          "rank": 3,
+          "umaban": 8,
+          "name": "ホウオウシーザー"
+        }
+      ],
+      "pred_hit": false,
+      "sanrenpuku": {
+        "combo": "2-6-8",
+        "payout": 72730
+      },
+      "bet_box": {
+        "is_focus": false
+      },
+      "source": {
+        "predict_json": "output/predict_20261222_24.json",
+        "racemark_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_babaCode=24&k_raceDate=2026/12/22&k_raceNo=8",
+        "refundmoney_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RefundMoneyList?k_babaCode=24&k_raceDate=2026/12/22"
+      }
+    },
+    {
+      "race_no": 9,
+      "race_name": "冬至特別Ａ６",
+      "konsen": {
+        "name": "混戦度",
+        "value": 10.2,
+        "is_focus": false,
+        "gap12": 11.13,
+        "gap15": 15.08,
+        "gap12_mid": 0.8,
+        "gap15_mid": 3.0,
+        "focus_th": 30.0,
+        "sc12": 0.0671,
+        "sc15": 0.1659
+      },
+      "pred_top5": [
+        {
+          "mark": "◎",
+          "umaban": 7,
+          "name": "ザンテソーロ",
+          "score": 67.56,
+          "sp": 87.2,
+          "base_index": 112.0,
+          "jockey": "加藤聡",
+          "jockey_add": 5.827500000000001,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612220924&date=2026%2F12%2F22&no=9&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=9&condition=1",
+            "nar_condition": "1"
+          }
+        },
+        {
+          "mark": "〇",
+          "umaban": 1,
+          "name": "リトルリリイ",
+          "score": 56.43,
+          "sp": 78.9,
+          "base_index": 109.0,
+          "jockey": "小笠羚",
+          "jockey_add": 0.0,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612220924&date=2026%2F12%2F22&no=9&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=9&condition=1",
+            "nar_condition": "1"
+          }
+        },
+        {
+          "mark": "▲",
+          "umaban": 12,
+          "name": "ジェットブレイク",
+          "score": 54.89,
+          "sp": 72.2,
+          "base_index": 117.0,
+          "jockey": "丹羽克",
+          "jockey_add": 2.85625,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612220924&date=2026%2F12%2F22&no=9&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=9&condition=1",
+            "nar_condition": "1"
+          }
+        },
+        {
+          "mark": "△",
+          "umaban": 2,
+          "name": "オテンバムスメ",
+          "score": 52.93,
+          "sp": 73.5,
+          "base_index": 106.0,
+          "jockey": "大畑慧",
+          "jockey_add": 3.7337499999999997,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612220924&date=2026%2F12%2F22&no=9&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=9&condition=1",
+            "nar_condition": "1"
+          }
+        },
+        {
+          "mark": "☆",
+          "umaban": 4,
+          "name": "シンガソング",
+          "score": 52.48,
+          "sp": 72.70191704846876,
+          "base_index": 103.0,
+          "jockey": "塚本征",
+          "jockey_add": 5.9275,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612220924&date=2026%2F12%2F22&no=9&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=9&condition=1",
+            "nar_condition": "1"
+          }
+        }
+      ],
+      "result_top3": [
+        {
+          "rank": 1,
+          "umaban": 7,
+          "name": "ザンテソーロ"
+        },
+        {
+          "rank": 2,
+          "umaban": 10,
+          "name": "ヤクジョ"
+        },
+        {
+          "rank": 3,
+          "umaban": 11,
+          "name": "イザベルソレイユ"
+        }
+      ],
+      "pred_hit": false,
+      "sanrenpuku": {
+        "combo": "7-10-11",
+        "payout": 370
+      },
+      "bet_box": {
+        "is_focus": false
+      },
+      "source": {
+        "predict_json": "output/predict_20261222_24.json",
+        "racemark_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_babaCode=24&k_raceDate=2026/12/22&k_raceNo=9",
+        "refundmoney_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RefundMoneyList?k_babaCode=24&k_raceDate=2026/12/22"
+      }
+    },
+    {
+      "race_no": 10,
+      "race_name": "午年納特別Ａ５",
+      "konsen": {
+        "name": "混戦度",
+        "value": 12.8,
+        "is_focus": false,
+        "gap12": 8.13,
+        "gap15": 12.08,
+        "gap12_mid": 0.8,
+        "gap15_mid": 3.0,
+        "focus_th": 30.0,
+        "sc12": 0.0896,
+        "sc15": 0.1989
+      },
+      "pred_top5": [
+        {
+          "mark": "◎",
+          "umaban": 6,
+          "name": "アオカミ",
+          "score": 64.34,
+          "sp": 85.9,
+          "base_index": 107.0,
+          "jockey": "塚本征",
+          "jockey_add": 5.9275,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612221024&date=2026%2F12%2F22&no=10&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=10&condition=1",
+            "nar_condition": "1"
+          }
+        },
+        {
+          "mark": "〇",
+          "umaban": 3,
+          "name": "イズルード",
+          "score": 56.21,
+          "sp": 79.6,
+          "base_index": 109.0,
+          "jockey": "大畑雅",
+          "jockey_add": 4.27375,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612221024&date=2026%2F12%2F22&no=10&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=10&condition=1",
+            "nar_condition": "1"
+          }
+        },
+        {
+          "mark": "▲",
+          "umaban": 4,
+          "name": "ピーチブロッサム",
+          "score": 55.29,
+          "sp": 78.6,
+          "base_index": 111.0,
+          "jockey": "近藤颯",
+          "jockey_add": 3.4675000000000002,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612221024&date=2026%2F12%2F22&no=10&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=10&condition=1",
+            "nar_condition": "1"
+          }
+        },
+        {
+          "mark": "△",
+          "umaban": 2,
+          "name": "スティルアローン",
+          "score": 53.5,
+          "sp": 82.1,
+          "base_index": 95.0,
+          "jockey": "大畑慧",
+          "jockey_add": 3.7337499999999997,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612221024&date=2026%2F12%2F22&no=10&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=10&condition=1",
+            "nar_condition": "1"
+          }
+        },
+        {
+          "mark": "☆",
+          "umaban": 7,
+          "name": "モズシューター",
+          "score": 52.26,
+          "sp": 76.0,
+          "base_index": 109.0,
+          "jockey": "丸野勝",
+          "jockey_add": 5.39875,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612221024&date=2026%2F12%2F22&no=10&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=10&condition=1",
+            "nar_condition": "1"
+          }
+        }
+      ],
+      "result_top3": [
+        {
+          "rank": 1,
+          "umaban": 10,
+          "name": "ロングトーン"
+        },
+        {
+          "rank": 2,
+          "umaban": 5,
+          "name": "ヨッシーリオ"
+        },
+        {
+          "rank": 3,
+          "umaban": 1,
+          "name": "グランドネビュラ"
+        }
+      ],
+      "pred_hit": false,
+      "sanrenpuku": {
+        "combo": "1-5-10",
+        "payout": 6270
+      },
+      "bet_box": {
+        "is_focus": false
+      },
+      "source": {
+        "predict_json": "output/predict_20261222_24.json",
+        "racemark_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_babaCode=24&k_raceDate=2026/12/22&k_raceNo=10",
+        "refundmoney_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RefundMoneyList?k_babaCode=24&k_raceDate=2026/12/22"
+      }
+    },
+    {
+      "race_no": 11,
+      "race_name": "エースメディア賞 （愛知県所属・愛知県デビュー馬限定） 若駒盃オープン",
+      "konsen": {
+        "name": "混戦度",
+        "value": 12.6,
+        "is_focus": false,
+        "gap12": 7.37,
+        "gap15": 13.82,
+        "gap12_mid": 0.8,
+        "gap15_mid": 3.0,
+        "focus_th": 30.0,
+        "sc12": 0.0979,
+        "sc15": 0.1784
+      },
+      "pred_top5": [
+        {
+          "mark": "◎",
+          "umaban": 1,
+          "name": "レマンノソヨカゼ",
+          "score": 64.01,
+          "sp": 68.7,
+          "base_index": 92.0,
+          "jockey": "塚本征",
+          "jockey_add": 5.9275,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612221124&date=2026%2F12%2F22&no=11&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=11&condition=1",
+            "nar_condition": "1"
+          }
+        },
+        {
+          "mark": "〇",
+          "umaban": 6,
+          "name": "ゴールドマスター",
+          "score": 56.64,
+          "sp": 62.3,
+          "base_index": 78.0,
+          "jockey": "丸野勝",
+          "jockey_add": 5.39875,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612221124&date=2026%2F12%2F22&no=11&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=11&condition=1",
+            "nar_condition": "1"
+          }
+        },
+        {
+          "mark": "▲",
+          "umaban": 4,
+          "name": "ネイティブダンス",
+          "score": 55.65,
+          "sp": 59.7,
+          "base_index": 77.0,
+          "jockey": "加藤聡",
+          "jockey_add": 5.827500000000001,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612221124&date=2026%2F12%2F22&no=11&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=11&condition=1",
+            "nar_condition": "1"
+          }
+        },
+        {
+          "mark": "△",
+          "umaban": 5,
+          "name": "ロイヤルアンバー",
+          "score": 53.12,
+          "sp": 57.2,
+          "base_index": 75.0,
+          "jockey": "大畑慧",
+          "jockey_add": 3.7337499999999997,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612221124&date=2026%2F12%2F22&no=11&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=11&condition=1",
+            "nar_condition": "1"
+          }
+        },
+        {
+          "mark": "☆",
+          "umaban": 11,
+          "name": "ニシキクイーン",
+          "score": 50.19,
+          "sp": 55.3,
+          "base_index": 72.0,
+          "jockey": "加藤利",
+          "jockey_add": 1.1287500000000001,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612221124&date=2026%2F12%2F22&no=11&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=11&condition=1",
+            "nar_condition": "1"
+          }
+        }
+      ],
+      "result_top3": [
+        {
+          "rank": 1,
+          "umaban": 10,
+          "name": "ソレーヌ"
+        },
+        {
+          "rank": 2,
+          "umaban": 8,
+          "name": "アルコパトリーナ"
+        },
+        {
+          "rank": 3,
+          "umaban": 2,
+          "name": "フィリアアスティ"
+        }
+      ],
+      "pred_hit": false,
+      "sanrenpuku": {
+        "combo": "2-8-10",
+        "payout": 6010
+      },
+      "bet_box": {
+        "is_focus": false
+      },
+      "source": {
+        "predict_json": "output/predict_20261222_24.json",
+        "racemark_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_babaCode=24&k_raceDate=2026/12/22&k_raceNo=11",
+        "refundmoney_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RefundMoneyList?k_babaCode=24&k_raceDate=2026/12/22"
+      }
+    },
+    {
+      "race_no": 12,
+      "race_name": "金シャチ最終戦７７７Ｃ",
+      "konsen": {
+        "name": "混戦度",
+        "value": 16.8,
+        "is_focus": false,
+        "gap12": 4.89,
+        "gap15": 10.68,
+        "gap12_mid": 0.8,
+        "gap15_mid": 3.0,
+        "focus_th": 30.0,
+        "sc12": 0.1406,
+        "sc15": 0.2193
+      },
+      "pred_top5": [
+        {
+          "mark": "◎",
+          "umaban": 7,
+          "name": "ペリバジャ",
+          "score": 62.99,
+          "sp": 61.3,
+          "base_index": 79.0,
+          "jockey": "小笠羚",
+          "jockey_add": 0.0,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612221224&date=2026%2F12%2F22&no=12&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=12&condition=1",
+            "nar_condition": "1"
+          }
+        },
+        {
+          "mark": "〇",
+          "umaban": 12,
+          "name": "マイネルアルゴー",
+          "score": 58.1,
+          "sp": 59.1,
+          "base_index": 80.0,
+          "jockey": "大畑雅",
+          "jockey_add": 4.27375,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612221224&date=2026%2F12%2F22&no=12&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=12&condition=1",
+            "nar_condition": "1"
+          }
+        },
+        {
+          "mark": "▲",
+          "umaban": 1,
+          "name": "ナムラカメコ",
+          "score": 55.89,
+          "sp": 58.8,
+          "base_index": 79.0,
+          "jockey": "細川智",
+          "jockey_add": 3.3762499999999998,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612221224&date=2026%2F12%2F22&no=12&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=12&condition=1",
+            "nar_condition": "1"
+          }
+        },
+        {
+          "mark": "△",
+          "umaban": 6,
+          "name": "アンフルラージュ",
+          "score": 54.34,
+          "sp": 59.1,
+          "base_index": 78.0,
+          "jockey": "木之葵",
+          "jockey_add": 0.0,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612221224&date=2026%2F12%2F22&no=12&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=12&condition=1",
+            "nar_condition": "1"
+          }
+        },
+        {
+          "mark": "☆",
+          "umaban": 10,
+          "name": "ミスデルマー",
+          "score": 52.31,
+          "sp": 58.5,
+          "base_index": 77.0,
+          "jockey": "加藤利",
+          "jockey_add": 1.1287500000000001,
+          "source": {
+            "kichiuma_fp_url": "https://www.kichiuma-chiho.net/php/search.php?race_id=202612221224&date=2026%2F12%2F22&no=12&id=24&p=fp",
+            "nar_table_url": "https://nar.k-ba.net/table.php?date=20261222&track=24&number=12&condition=1",
+            "nar_condition": "1"
+          }
+        }
+      ],
+      "result_top3": [
+        {
+          "rank": 1,
+          "umaban": 7,
+          "name": "ペリバジャ"
+        },
+        {
+          "rank": 2,
+          "umaban": 8,
+          "name": "ミヤムーブメント"
+        },
+        {
+          "rank": 3,
+          "umaban": 1,
+          "name": "ナムラカメコ"
+        }
+      ],
+      "pred_hit": false,
+      "sanrenpuku": {
+        "combo": "1-7-8",
+        "payout": 3990
+      },
+      "bet_box": {
+        "is_focus": false
+      },
+      "source": {
+        "predict_json": "output/predict_20261222_24.json",
+        "racemark_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_babaCode=24&k_raceDate=2026/12/22&k_raceNo=12",
+        "refundmoney_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RefundMoneyList?k_babaCode=24&k_raceDate=2026/12/22"
+      }
+    }
+  ],
+  "pnl_summary": {
+    "focus_races": 0,
+    "hits": 0,
+    "box_n": 5,
+    "bet_unit": 100,
+    "bet_points_per_race": 10,
+    "invest": 0,
+    "payout": 0,
+    "profit": 0
+  },
+  "pnl_total": {
+    "invest": 3268000,
+    "payout": 2179610,
+    "profit": -1083280,
+    "races": 3268,
+    "hits": 1126,
+    "last_updated": "2026-12-21T13:00:50",
+    "pred_races": 11256,
+    "pred_hits": 4069,
+    "pred_hit_rate": 36.2,
+    "pred_by_place": {
+      "高知": {
+        "races": 952,
+        "hits": 392,
+        "hit_rate": 41.2
+      },
+      "佐賀": {
+        "races": 1045,
+        "hits": 436,
+        "hit_rate": 41.7
+      },
+      "大井": {
+        "races": 935,
+        "hits": 293,
+        "hit_rate": 31.3
+      },
+      "名古屋": {
+        "races": 1161,
+        "hits": 346,
+        "hit_rate": 29.8
+      },
+      "姫路": {
+        "races": 252,
+        "hits": 80,
+        "hit_rate": 31.7
+      },
+      "川崎": {
+        "races": 589,
+        "hits": 161,
+        "hit_rate": 27.3
+      },
+      "笠松": {
+        "races": 831,
+        "hits": 334,
+        "hit_rate": 40.2
+      },
+      "船橋": {
+        "races": 605,
+        "hits": 175,
+        "hit_rate": 28.9
+      },
+      "浦和": {
+        "races": 499,
+        "hits": 113,
+        "hit_rate": 22.6
+      },
+      "水沢": {
+        "races": 695,
+        "hits": 257,
+        "hit_rate": 37.0
+      },
+      "金沢": {
+        "races": 912,
+        "hits": 415,
+        "hit_rate": 45.5
+      },
+      "園田": {
+        "races": 1231,
+        "hits": 468,
+        "hit_rate": 38.0
+      },
+      "門別": {
+        "races": 884,
+        "hits": 391,
+        "hit_rate": 44.2
+      },
+      "盛岡": {
+        "races": 665,
+        "hits": 208,
+        "hit_rate": 31.3
+      }
+    },
+    "roi": 66.8,
+    "hit_rate": 34.5
+  },
+  "generated_at": "2026-12-22T13:00:43",
+  "source": {
+    "predict_json": "output/predict_20261222_24.json",
+    "refundmoney_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RefundMoneyList?k_babaCode=24&k_raceDate=2026/12/22"
+  }
+}
